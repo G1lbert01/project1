@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="image/logo.png" type="image/svg+xml">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hom Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <nav class="navbar">
+    <div class="logo-section">
+      <img src="image/logo.png" alt="1RA Talents Logo" class="logo">
+      <span class="brand-name">1RA Talents</span>
+    </div>
+    <ul class="nav-links">
+       <li><a href="index.html">Home</a></li>
+        <li><a href="ourteam.html">our team</a></li>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="address.html">Address</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="more.html">more</a></li>
+        <li><a href="apply.html">Apply Here</a></li>
+    </ul>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  </nav>
+
+  <script>
+    function toggleMenu() {
+      document.querySelector('.nav-links').classList.toggle('active');
+    }
+  </script>,
+  <br>
+    <div class="slideshow-container">
+
+<div class="mySlides fade">
+  <div class="numbertext"><b>1 / 3</b></div>
+  <img src="image/image1.jpg" style="width:100%">
+  <div class="text" style="font-size: 25px;"><b>Welcome to 1RA Talents </b></div>
+</div>
+
+<div class="mySlides fade">
+  <div class="numbertext"><b>2 / 3</b></div>
+  <img src="image/image2.jpg" style="width:100%">
+  <div class="text" style="font-size: 25px;"><b>Empowering the Next Generation from Kimonyi, Rwanda </b></div>
+</div>
+
+<div class="mySlides fade">
+  <div class="numbertext"><b>3 / 3</b></div>
+  <img src="image/image3.jpeg" style="width:100%">
+  <div class="text">Caption Three</div>
+</div>
+
+<a class="prev" onclick="plusSlides(-1)">❮</a>
+<a class="next" onclick="plusSlides(1)">❯</a>
+
+</div>
+<br>
+
+<div style="text-align:center">
+  <span class="dot" onclick="currentSlide(1)"></span> 
+  <span class="dot" onclick="currentSlide(2)"></span> 
+  <span class="dot" onclick="currentSlide(3)"></span> 
+</div>
+<h2 style="text-align:center">👫 Join the Movement</h2>
+<div class="row">
+  <div class="column">
+    <div class="card">
+      <div class="container">
+        <h2>🌈 Our Vision</h2>
+        <!-- <p class="title">CEO & Founder</p> -->
+        <p>We envision a world where every child—regardless of background—has the opportunity to discover their inner brilliance. 
+          At 1RA Talents, we’re building a movement that celebrates creativity, nurtures curiosity, 
+          and empowers children to become confident,
+           compassionate changemakers.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="column">
+    <div class="card">
+      <div class="container">
+        <h2>🌟 Why It Matters</h2>
+        <!-- <p class="title">Head Coach</p> -->
+        <p>Talent isn’t just about skill—it’s about confidence, opportunity, and belief. 
+          We work closely with families and communities to ensure every child has the chance to shine, 
+          regardless of background or resources.</p>
+        <!-- <p>mike@gmail.com</p> -->
+      </div>
+    </div>
+  </div>
+  
+  <div class="column">
+    <div class="card">
+      <div class="container">
+        <h2>🧠 Our Approach</h2>
+        <!-- <p class="title">Doctor</p> -->
+        <p>We don’t just teach skills—we cultivate environments where children feel safe to explore, 
+          express, and evolve. Our programs are hands-on, inclusive, 
+          and guided by mentors who believe in the power of encouragement.</p>
+        <!-- <p>john@gmail.com</p> -->
+      </div>
+    </div>
+  </div>
+</div> 
+
+<div style="text-align:center" style="padding: 10px;">
+  <span class="dot"></span> 
+  <span class="dot"></span> 
+  <span class="dot"></span> 
+</div>
+<br>
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-column">
+      <h3>info</h3>
+      <p>We are committed to delivering top-notch solutions that empower your digital journey. Explore our services and discover how we can help you grow.</p>
+    </div>
+    <div class="footer-column">
+      <h3>Contact Us</h3>
+      <ul>
+        <li>📍 Based in Kimonyi, Musanze District</li>
+        <li>📧 <b>Email:</b> hello@1ratalents.rw</li>
+        <li>📞 <b>Phone:</b> +250 794 489 912</li>
+        <li>  <b>Address:</b> 123 Innovation Drive, Tech City</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script>
+let slideIndex = 1;
+showSlides(slideIndex);
+
+function plusSlides(n) {
+  showSlides(slideIndex += n);
+}
+
+function currentSlide(n) {
+  showSlides(slideIndex = n);
+}
+
+function showSlides(n) {
+  let i;
+  let slides = document.getElementsByClassName("mySlides");
+  let dots = document.getElementsByClassName("dot");
+  if (n > slides.length) {slideIndex = 1}    
+  if (n < 1) {slideIndex = slides.length}
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";  
+  }
+  for (i = 0; i < dots.length; i++) {
+    dots[i].className = dots[i].className.replace(" active", "");
+  }
+  slides[slideIndex-1].style.display = "block";  
+  dots[slideIndex-1].className += " active";
+}
+</script>
+
+</body>
+</html>

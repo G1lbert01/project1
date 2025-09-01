@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="image/logo.png" type="image/svg+xml">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>more information</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body">
+ <nav class="navbar">
+    <div class="logo-section">
+      <img src="image/logo.png" alt="1RA Talents Logo" class="logo">
+      <span class="brand-name">1RA Talents</span>
+    </div>
+    <ul class="nav-links">
+       <li><a href="index.html">Home</a></li>
+        <li><a href="ourteam.html">our team</a></li>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="address.html">Address</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="more.html">more</a></li>
+        <li><a href="apply.html">Apply Here</a></li>
+    </ul>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  </nav>
+<h2 style="text-align:center">more information</h2>
+<div class="row">
+  <div class="column">
+    <div class="card">
+      <div class="container">
+        <h2>🌈 Our Vision</h2>
+        <!-- <p class="title">CEO & Founder</p> -->
+        <p>We envision a world where every child—regardless of background—has the opportunity to discover their inner brilliance. 
+          At 1RA Talents, we’re building a movement that celebrates creativity, nurtures curiosity, 
+          and empowers children to become confident,
+           compassionate changemakers.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="column">
+    <div class="card">
+      <div class="container">
+        <h2>💡 Our Mission</h2>
+        <!-- <p class="title">Head Coach</p> -->
+        <p>At 1RA Talents, we believe every child is born with a spark. Our mission is to help young minds uncover their unique gifts—whether it's in art, music, science, sports, or storytelling—and nurture those talents into lifelong passions.
+
+We create safe, joyful spaces where children feel seen, heard, and inspired to dream big.</p>
+        <!-- <p>mike@gmail.com</p> -->
+      </div>
+    </div>
+  </div>
+  
+  <div class="column">
+    <div class="card">
+      <div class="container">
+        <h2>🎨 What We Do</h2>
+        <!-- <p class="title">Doctor</p> -->
+        <p><b>- Creative Workshops:</b> Painting, drawing, crafts, and design <br>
+            <b>- Music & Dance Classes:</b> Rhythm, movement, and self-expression <br>
+            <b>- Tech for Kids:</b> Coding, robotics, and digital storytelling <br>
+             <b>- Mentorship & Life Skills:</b> Building character, leadership, and self-esteem</p>
+        <!-- <p>john@gmail.com</p> -->
+      </div>
+    </div>
+  </div>
+</div> 
+<div style="text-align:center" style="padding: 10px;">
+  <span class="dot"></span> 
+  <span class="dot"></span> 
+  <span class="dot"></span> 
+</div>
+<br>
+
+<p><b>Click the button to sort the table alphabetically, by name:</b></p>
+<p><button onclick="sortTable()" class="sort"><b>Sort</b></button></p>
+
+<table id="myTable">
+  <tr>
+    <th>Name</th>
+    <th>Country</th>
+  </tr>
+  <tr>
+    <td>hagenimana gilbert</td>
+    <td>rwanda</td>
+  </tr>
+  <tr>
+    <td>freddy</td>
+    <td>UK</td>
+  </tr>
+  <tr>
+    <td>gahima faxson</td>
+    <td>Germany</td>
+  </tr>
+  <tr>
+    <td>habumugisha yves</td>
+    <td>Germany</td>
+  </tr>
+  <tr>
+    <td>kukuzo 2k</td>
+    <td>Italy</td>
+  </tr>
+  <tr>
+    <td>manzi cedrick</td>
+    <td>France</td>
+  </tr>
+</table>
+
+<script>
+function sortTable() {
+  var table, rows, switching, i, x, y, shouldSwitch;
+  table = document.getElementById("myTable");
+  switching = true;
+  /*Make a loop that will continue until
+  no switching has been done:*/
+  while (switching) {
+    //start by saying: no switching is done:
+    switching = false;
+    rows = table.rows;
+    /*Loop through all table rows (except the
+    first, which contains table headers):*/
+    for (i = 1; i < (rows.length - 1); i++) {
+      //start by saying there should be no switching:
+      shouldSwitch = false;
+      /*Get the two elements you want to compare,
+      one from current row and one from the next:*/
+      x = rows[i].getElementsByTagName("TD")[0];
+      y = rows[i + 1].getElementsByTagName("TD")[0];
+      //check if the two rows should switch place:
+      if (x.innerHTML.toLowerCase() > y.innerHTML.toLowerCase()) {
+        //if so, mark as a switch and break the loop:
+        shouldSwitch = true;
+        break;
+      }
+    }
+    if (shouldSwitch) {
+      /*If a switch has been marked, make the switch
+      and mark that a switch has been done:*/
+      rows[i].parentNode.insertBefore(rows[i + 1], rows[i]);
+      switching = true;
+    }
+  }
+}
+</script>
+<br>
+<div style="text-align:center" style="padding: 10px;">
+  <span class="dot"></span> 
+  <span class="dot"></span> 
+  <span class="dot"></span> 
+</div>
+<br>
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-column">
+      <h3>info</h3>
+      <p>We are committed to delivering top-notch solutions that empower your digital journey. Explore our services and discover how we can help you grow.</p>
+    </div>
+    <div class="footer-column">
+      <h3>Contact Us</h3>
+      <ul>
+        <li>📍 Based in Kimonyi, Musanze District</li>
+        <li>📧 <b>Email:</b> hello@1ratalents.rw</li>
+        <li>📞 <b>Phone:</b> +250 794 489 912</li>
+        <li>  <b>Address:</b> 123 Innovation Drive, Tech City</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
